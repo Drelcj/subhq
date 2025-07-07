@@ -5,7 +5,7 @@ import { Badge } from "@/components/ui/badge"
 import { Shield, Zap, Clock, Star, ArrowRight } from "lucide-react"
 import Link from "next/link"
 import Image from "next/image"
-import { motion } from "framer-motion"
+import { motion, easeInOut, easeOut } from "framer-motion"
 import { useInView } from "react-intersection-observer"
 
 export function EnhancedHeroSection() {
@@ -39,7 +39,7 @@ export function EnhancedHeroSection() {
       y: 0,
       transition: {
         duration: 0.6,
-        ease: "easeOut",
+        ease: easeOut,
       },
     },
   }
@@ -49,7 +49,7 @@ export function EnhancedHeroSection() {
     transition: {
       duration: 4,
       repeat: Number.POSITIVE_INFINITY,
-      ease: "easeInOut",
+      ease: easeInOut,
     },
   }
 
@@ -58,7 +58,7 @@ export function EnhancedHeroSection() {
     transition: {
       duration: 2,
       repeat: Number.POSITIVE_INFINITY,
-      ease: "easeInOut",
+      ease: easeInOut,
     },
   }
 
