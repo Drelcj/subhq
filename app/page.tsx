@@ -1,17 +1,17 @@
-import { EnhancedHeroSection } from "@/components/enhanced-hero-section"
-import { EnhancedServicesSection } from "@/components/enhanced-services-section"
+import { HeroSection } from "@/components/hero-section"
+import { ServicesSection } from "@/components/services-section"
 import { PricingSection } from "@/components/pricing-section"
-import { EnhancedAboutSection } from "@/components/enhanced-about-section"
-import { EnhancedContactSection } from "@/components/enhanced-contact-section"
+import { AboutSection } from "@/components/about-section"
+import { ContactSection } from "@/components/contact-section"
 
 export default function HomePage() {
   return (
     <>
-      <EnhancedHeroSection />
-      <EnhancedServicesSection />
+      <HeroSection />
+      <ServicesSection />
       <PricingSection />
-      <EnhancedAboutSection />
-      <EnhancedContactSection />
+      <AboutSection />
+      <ContactSection />
     </>
   )
 }
